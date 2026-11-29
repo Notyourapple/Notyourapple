@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "A needle is not sharp at both ends." — **Chinese Proverb**
+> 💬 "Give a girl the right shoes, and she can conquer the world." — **Bette Midler**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
