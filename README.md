@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Give a girl the right shoes, and she can conquer the world." — **Bette Midler**
+> 💬 "Act the way you want to be and soon you'll be the way you act." — **Les Brown**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
