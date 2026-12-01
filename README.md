@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Act the way you want to be and soon you'll be the way you act." — **Les Brown**
+> 💬 "The happiness of your life depends upon the quality of your thoughts; therefore guard accordingly." — **Marcus Aurelius**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
