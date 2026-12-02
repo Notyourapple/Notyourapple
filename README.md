@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "The happiness of your life depends upon the quality of your thoughts; therefore guard accordingly." — **Marcus Aurelius**
+> 💬 "A man should never be ashamed to own that he has been in the wrong, which is but saying, that he is wiser today than yesterday." — **Jonathan Swift**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
