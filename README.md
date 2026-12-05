@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "The pessimist complains about the wind; the optimist expects it to change; the realist adjusts the sails." — **Colin R. Davis**
+> 💬 "Be gentle with yourself. Think less and feel more. Be as happy as you can. You only have this moment." — **Dan Millman**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
