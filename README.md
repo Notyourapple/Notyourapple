@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Be gentle with yourself. Think less and feel more. Be as happy as you can. You only have this moment." — **Dan Millman**
+> 💬 "If I can pay the bills, I'm happy." — **Morgan Wootten**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
