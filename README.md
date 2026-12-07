@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "If I can pay the bills, I'm happy." — **Morgan Wootten**
+> 💬 "You only live once, but if you do it right, once is enough." — **Mae West**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
