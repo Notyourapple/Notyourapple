@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "You only live once, but if you do it right, once is enough." — **Mae West**
+> 💬 "A mountain never yields to the wind no matter how strong it is." — **Zen Proverb**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
