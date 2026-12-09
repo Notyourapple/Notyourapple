@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "A mountain never yields to the wind no matter how strong it is." — **Zen Proverb**
+> 💬 "It's much better to do good in a way that no one knows anything about it." — **Leo Tolstoy**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
