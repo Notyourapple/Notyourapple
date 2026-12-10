@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "It's much better to do good in a way that no one knows anything about it." — **Leo Tolstoy**
+> 💬 "Winning isn't always championships." — **Michael Jordan**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
