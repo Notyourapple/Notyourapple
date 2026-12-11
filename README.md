@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Winning isn't always championships." — **Michael Jordan**
+> 💬 "Let my soul smile through my heart and my heart smile through my eyes, that I may scatter rich smiles in sad hearts." — **Paramahansa Yogananda**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
