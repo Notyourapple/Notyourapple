@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Let my soul smile through my heart and my heart smile through my eyes, that I may scatter rich smiles in sad hearts." — **Paramahansa Yogananda**
+> 💬 "No matter how tall the mountain is, it cannot block the sun." — **Chinese Proverb**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
