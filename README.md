@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "No matter how tall the mountain is, it cannot block the sun." — **Chinese Proverb**
+> 💬 "Human behavior flows from three main sources: desire, emotion, and knowledge." — **Plato**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
