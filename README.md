@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Human behavior flows from three main sources: desire, emotion, and knowledge." — **Plato**
+> 💬 "It only takes a split second to smile and forget, yet to someone that needed it, it can last a lifetime." — **Steve Maraboli**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
