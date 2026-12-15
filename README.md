@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "It only takes a split second to smile and forget, yet to someone that needed it, it can last a lifetime." — **Steve Maraboli**
+> 💬 "Curiosity is the most powerful thing you own." — **James Cameron**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
