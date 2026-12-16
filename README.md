@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Curiosity is the most powerful thing you own." — **James Cameron**
+> 💬 "Reality is the leading cause of stress among those in touch with it." — **Lily Tomlin**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
