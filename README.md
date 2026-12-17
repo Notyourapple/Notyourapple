@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Reality is the leading cause of stress among those in touch with it." — **Lily Tomlin**
+> 💬 "You cannot control the behavior of others, but you can always choose how you respond to it." — **Roy T. Bennett**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
