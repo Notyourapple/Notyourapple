@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "You cannot control the behavior of others, but you can always choose how you respond to it." — **Roy T. Bennett**
+> 💬 "Welcome every morning with a smile. Look on the new day as another gift from your Creator, another golden opportunity." — **Og Mandino**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
