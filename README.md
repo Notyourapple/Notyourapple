@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Welcome every morning with a smile. Look on the new day as another gift from your Creator, another golden opportunity." — **Og Mandino**
+> 💬 "Life is ten percent what you experience and ninety percent how you respond to it." — **Unknown**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
