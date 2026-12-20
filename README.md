@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Life is ten percent what you experience and ninety percent how you respond to it." — **Unknown**
+> 💬 "The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest." — **Josh Waitzkin**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
