@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "The fact of the matter is that there will be nothing learned from any challenge in which we don't try our hardest." — **Josh Waitzkin**
+> 💬 "Only put off until tomorrow what you are willing to die having left undone." — **Pablo Picasso**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
