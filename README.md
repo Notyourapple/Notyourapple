@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "No matter how qualified or deserving we are, we will never reach a better life until we can imagine it for ourselves and allow ourselves to have it." — **Richard Bach**
+> 💬 "Live, travel, adventure, bless, and don't be sorry." — **Jack Kerouac**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
