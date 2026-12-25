@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "No matter who you are, we're creatures of habit. The better your habits are, the better they will be in pressure situations." — **Wayne Gretzky**
+> 💬 "In spite of everything, I shall rise again." — **Vincent van Gogh**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
