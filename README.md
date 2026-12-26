@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "In spite of everything, I shall rise again." — **Vincent van Gogh**
+> 💬 "The greatest deception men suffer is from their own opinions." — **Leonardo da Vinci**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
