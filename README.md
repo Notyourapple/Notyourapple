@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "The greatest deception men suffer is from their own opinions." — **Leonardo da Vinci**
+> 💬 "Keep your eyes on the stars, but remember to keep your feet on the ground." — **Theodore Roosevelt**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
