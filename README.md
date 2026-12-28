@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Keep your eyes on the stars, but remember to keep your feet on the ground." — **Theodore Roosevelt**
+> 💬 "Vision is the art of seeing things invisible." — **Jonathan Swift**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
