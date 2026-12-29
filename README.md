@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Vision is the art of seeing things invisible." — **Jonathan Swift**
+> 💬 "Your neighbor is the man who needs you." — **Elbert Hubbard**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
