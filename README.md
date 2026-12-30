@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Your neighbor is the man who needs you." — **Elbert Hubbard**
+> 💬 "The secret of getting ahead is getting started." — **Mark Twain**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
