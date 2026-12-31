@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "The secret of getting ahead is getting started." — **Mark Twain**
+> 💬 "You have to give up some of the old so that you can make room for the new." — **Yanni**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
