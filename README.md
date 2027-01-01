@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "You have to give up some of the old so that you can make room for the new." — **Yanni**
+> 💬 "Don't stumble over something that's behind you." — **Steve Harvey**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
