@@ -308,7 +308,7 @@ const gaurab = {
 ## 💬 Thought of the Day
 
 <!-- QUOTE:START -->
-> 💬 "Don't stumble over something that's behind you." — **Steve Harvey**
+> 💬 "To a mind that is still, the entire universe surrenders." — **Zhuangzi**
 <!-- QUOTE:END -->
 
 <img src="./assets/divider.svg" width="100%" />
